@@ -1,0 +1,10 @@
+model_code,model_name,owner,dataset,seed,settings,accuracy,balanced_accuracy,f1_macro,mcc,qwk,roc_auc_ovr,train_time_sec,inference_time_ms_per_image,model_size_mb,notes
+M-1,Softmax regression,Member 2,K3-test,42,,,,,,,,,,
+M-2,KNN,Member 2,K3-test,42,,,,,,,,,,
+M-3,Decision tree,Member 2,K3-test,42,,,,,,,,,,
+M-4,SVM,Member 2,K3-test,42,,,,,,,,,,
+M-5,PCA pipeline,Member 2,K3-test,42,,,,,,,,,,
+M-6,Ensemble,Member 2,K3-test,42,,,,,,,,,,
+M-7,ANN/MLP,Mustafa,K3-test,42,,,,,,,,,,
+M-8,CNN/ResNet-18,Mustafa,K3-test,42,,,,,,,,,,
+M-9,CNN embeddings + classical,Mustafa,K3-test,42,,,,,,,,,,

@@ -1,0 +1,26 @@
+# Datasets: download from Mendeley, never upload
+data/raw/
+data/processed/
+*.zip
+*.rar
+*.7z
+
+# Large model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local files
+.env
+*.key
+.DS_Store
+Thumbs.db
