@@ -1,0 +1,27 @@
+{
+  "raw_files": 8263,
+  "canonical_images": 8260,
+  "split_counts": {
+    "train": 5778,
+    "test": 1656,
+    "val": 826
+  },
+  "grade_counts": {
+    "0": 3253,
+    "1": 1495,
+    "2": 2175,
+    "3": 1086,
+    "4": 251
+  },
+  "patient_overlap": 0,
+  "auto_test": "excluded from every split",
+  "auto_test_overlap": {
+    "auto_test_present": true,
+    "files": 1533,
+    "unique_sha256": 1526,
+    "patients": 811,
+    "patients_shared_with_train": 0,
+    "patients_shared_with_val": 0,
+    "patients_shared_with_test": 811
+  }
+}

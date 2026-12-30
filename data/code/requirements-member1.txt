@@ -1,0 +1,9 @@
+# Python 3.13 (current Colab). Versions seen in Member 1's own notebook run are
+# numpy 2.4.6, scipy 1.16.3, scikit-image 0.25.2 and Pillow 13.0.0.
+numpy==2.4.6
+scipy==1.16.3
+scikit-image==0.25.2
+Pillow==13.0.0
+pandas==2.2.3
+scikit-learn==1.6.1
+huggingface_hub>=0.30
