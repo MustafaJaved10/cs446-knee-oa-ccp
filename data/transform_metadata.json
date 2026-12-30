@@ -1,0 +1,42 @@
+{
+  "fit_scope": "train_only",
+  "cv_warning": "Refit selector/scaler/PCA/SMOTE inside each CV training fold; do not reuse full-train objects for CV.",
+  "anova_k": 500,
+  "pca_components": 187,
+  "pca_explained_variance": 0.9508206248283386,
+  "shapes": {
+    "train_selected": [
+      5778,
+      500
+    ],
+    "val_selected": [
+      826,
+      500
+    ],
+    "test_selected": [
+      1656,
+      500
+    ],
+    "train_pca": [
+      5778,
+      187
+    ],
+    "val_pca": [
+      826,
+      187
+    ],
+    "test_pca": [
+      1656,
+      187
+    ]
+  },
+  "library_versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2",
+    "Pillow": "13.0.0",
+    "scipy": "1.16.3"
+  }
+}
